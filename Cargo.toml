@@ -1,0 +1,9 @@
+[package]
+name = "webscrape-dom-parser"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight DOM parser with traversal and mutation"
+[dependencies]
+scraper = "0.22"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
